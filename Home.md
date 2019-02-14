@@ -8,8 +8,8 @@ It's important to note that while GitHub repositories are often used for storing
 
 Organization of Repository
 * **/base** Holds code sets that can be distributed and used
-* * **/sets** XML fragments for each of the code tables, held here for easier viewing of change history
-* * **/Compiled.xml** all the XML fragments joined into a single table, this is the file that should be used by other projects
+ * **/sets** XML fragments for each of the code tables, held here for easier viewing of change history
+ * **/Compiled.xml** all the XML fragments joined into a single table, this is the file that should be used by other projects
 * **/cdc-source** Source documents downloaded from the CDC website
 * **/other-source** Other source documents, not from CDC website, used to inform codebase values, kept for documentation and support
 
