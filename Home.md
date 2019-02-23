@@ -11,4 +11,6 @@ It's important to note that while GitHub repositories are often used for storing
 * **/cdc-source** Source documents downloaded from the CDC website
 * **/other-source** Other source documents, not from CDC website, used to inform codebase values, kept for documentation and support
 
+### Format of Code Sets
 
+The XML fragments are 
