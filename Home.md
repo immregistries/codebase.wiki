@@ -4,7 +4,7 @@ It's important to note that while GitHub repositories are often used for storing
 * [CodeBase Util](https://github.com/immregistries/codebase-util/wiki) - Used to help format XML files and import CDC data
 * [CodeBase Client](https://github.com/immregistries/codebase-client) - Java library that gives easy access to codebase information, used by MQE to access XML
 
-# Organization of Repository
+### Organization of Repository
 * **/base** Holds code sets that can be distributed and used
   * **/sets** XML fragments for each of the code tables, held here for easier viewing of change history
   * **/Compiled.xml** all the XML fragments joined into a single table, this is the file that should be used by other projects
