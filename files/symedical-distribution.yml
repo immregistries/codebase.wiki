@@ -1,0 +1,360 @@
+openapi: 3.0.1
+info:
+  title: Vaccine Code Set rest services
+  description: These are rest services provided around the ftp status of code set files
+  version: '0.1'
+servers:
+  - url: 'https://vaccinecodeset.cdc.gov'
+paths:
+  /SymedicalDistributionREST/api/distributionext/subscribe:
+    post:
+      description: Subscribes the mnemonic to the package
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                distributionPackageUID:
+                  type: string
+                  format: uuid
+                distributionNodeUID:
+                  type: string
+                  format: uuid
+                distributionGroupMnemonic:
+                  type: string
+                userName:
+                  type: string
+            examples:
+              '0':
+                value: |-
+                  {
+                      "distributionGroupMnemonic": "AIRA_JDI", 
+                      "distributionPackageUID": "a72c4170-7960-e911-a188-0e9e89df70ac", 
+                      "distributionNodeUID": "0e826259-5e5c-e911-85f9-3eb3d3152801",
+                      "userName": "chris"
+                  }
+      responses:
+        '200':
+          description: basically everything is a 200
+          content:
+            application/json; charset=utf-8:
+              schema:
+                $ref: "#/components/schemas/BasicResponse"
+      servers:
+        - url: 'https://vaccinecodeset.cdc.gov'
+    servers:
+      - url: 'https://vaccinecodeset.cdc.gov'
+  /SymedicalDistributionREST/api/distributionext/available/{group_mnemonic}:
+    get:
+      description: Fetch available packages to download for the given mnemonic
+      parameters:
+        - in: path
+          name: group_mnemonic
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: basically everything is a 200
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AvailableResponse"
+      servers:
+        - url: 'https://vaccinecodeset.cdc.gov'
+    servers:
+      - url: 'https://vaccinecodeset.cdc.gov'
+  /SymedicalDistributionREST/api/distributionext/pending/{group_mnemonic}:
+    post:
+      description: Retrieve list of pending packages for the given mnemonic
+      parameters:
+        - in: path
+          name: group_mnemonic
+          required: true
+          schema:
+            type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                distributionNodeUID:
+                  type: string
+                  format: uuid
+                distributionGroupMnemonic:
+                  type: string
+                  format: uuid
+            examples:
+              '0':
+                value: >-
+                  {"distributionGroupMnemonic": "AIRA_JDI",
+                  "distributionNodeUID": "0e826259-5e5c-e911-85f9-3eb3d3152801"}
+      responses:
+        '200':
+          description: basically everything is a 200
+          content:
+            application/json; charset=utf-8:
+              schema:
+                $ref: "#/components/schemas/PendingResponse"
+              examples: {}
+      servers:
+        - url: 'https://vaccinecodeset.cdc.gov'
+    servers:
+      - url: 'https://vaccinecodeset.cdc.gov'
+  /SymedicalDistributionREST/api/distributionext/applystate:
+    post:
+      description: Sets the apply state for the node / mnemonic
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                distributionPackageUID:
+                  type: string
+                  format: uuid
+                distributionNodeUID:
+                  type: string
+                  format: uuid
+                distributionGroupMnemonic:
+                  type: string
+            examples:
+              '0':
+                value: >-
+                  {"distributionGroupMnemonic": "AIRA_JDI",
+                  "distributionNodeUID": "0e826259-5e5c-e911-85f9-3eb3d3152801",
+                  "distributionPackageUID":
+                  "a72c4170-7960-e911-a188-0e9e89df70ac"}
+      responses:
+        '200':
+          description: basically everything is a 200
+          content:
+            application/json; charset=utf-8:
+              schema:
+                $ref: "#/components/schemas/BasicResponse"
+              examples: {}
+      servers:
+        - url: 'https://vaccinecodeset.cdc.gov'
+    servers:
+      - url: 'https://vaccinecodeset.cdc.gov'
+  /SymedicalDistributionREST/api/distributionext/downloadstate:
+    post:
+      description: Sets the download state of the package for the mnemonic
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                distributionPackageUID:
+                  type: string
+                  format: uuid
+                distributionGroupMnemonic:
+                  type: string
+            examples:
+              '0':
+                value: >-
+                  {"distributionGroupMnemonic": "AIRA_JDI",
+                  "distributionPackageUID":
+                  "a72c4170-7960-e911-a188-0e9e89df70ac"}
+      responses:
+        '200':
+          description: basically everything is a 200
+          content:
+            application/json; charset=utf-8:
+              schema:
+                $ref: "#/components/schemas/BasicResponse"
+              examples: {}
+      servers:
+        - url: 'https://vaccinecodeset.cdc.gov'
+    servers:
+      - url: 'https://vaccinecodeset.cdc.gov'
+  /SymedicalDistributionREST/api/distributionext/unsubscribe:
+    post:
+      description: Unsubscribes the mnemonic from the package
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                distributionPackageUID:
+                  type: string
+                  format: uuid
+                distributionGroupMnemonic:
+                  type: string
+                userName:
+                  type: string
+            examples:
+              '0':
+                value: >-
+                  {"distributionGroupMnemonic": "AIRA_JDI",
+                  "distributionPackageUID":
+                  "a72c4170-7960-e911-a188-0e9e89df70ac", "userName": "chris"}
+      responses:
+        '200':
+          description: basically everything is a 200
+          content:
+            application/json; charset=utf-8:
+              schema:
+                $ref: "#/components/schemas/BasicResponse"
+      servers:
+        - url: 'https://vaccinecodeset.cdc.gov'
+    servers:
+      - url: 'https://vaccinecodeset.cdc.gov'
+
+components:
+  schemas:
+    BasicResponse:
+      type: object
+      properties:
+        $id:
+          type: string
+        IsGood:
+          type: boolean
+        Message:
+          type: string
+        MessageItem:
+          type: string
+        StackTrace:
+          type: string
+  
+    PendingResponse:
+      type: object
+      properties:
+        $id:
+          type: string
+        ServerMnemonic:
+          type: string
+        IsGood:
+          type: boolean
+        Message:
+          type: string
+        Packages:
+          type: array
+          items:
+            type: object
+            properties:
+              $id:
+                type: string
+              PackageName:
+                type: string
+              PackageSize:
+                type: integer
+              PackageHash:
+                type: string
+              DistributionPackageUID:
+                type: string
+                format: uuid
+              IsFullPackage:
+                type: boolean
+              ServiceProperties:
+                type: string
+  
+    AvailableResponse:
+      type: object
+      properties:
+        $id:
+          type: string
+        IsGood:
+          type: boolean
+        Message:
+          type: string
+        PackageItems:
+          type: array
+          items:
+            type: object
+            properties:
+              $id:
+                type: string
+              ServerMnemonic:
+                type: string
+              ServerName:
+                type: string
+              ListUID:
+                type: string
+                format: uuid
+              ListName:
+                type: string
+              PackageUID:
+                type: string
+                format: uuid
+              PackagePublishDate:
+                type: string
+                format: date-time
+              PackageFileName:
+                type: string
+              PackageApprovedToSubscribe:
+                type: boolean
+              PackageDownloadIsDisabled:
+                type: boolean
+              PackageComment:
+                type: string
+              PackageSize:
+                type: string
+              PackageTemplateAutoApprove:
+                type: boolean
+              PackageTemplateChangeReviewEnabled:
+                type: boolean
+              PackageTemplateUID:
+                type: string
+                format: uuid
+              PackageTemplateDescription:
+                type: string
+              PackageTemplateSearchKeywords:
+                type: string
+              PackageTemplateDomain:
+                type: string
+              PackageTemplateFrequency:
+                type: string
+              PackageTemplateLicensing:
+                type: object
+                properties:
+                  $id:
+                    type: string
+                  Requirement:
+                    type: string
+                  Description:
+                    type: string
+                  ApprovalRequired:
+                    type: boolean
+                  HasLicensor:
+                    type: boolean
+                  LicensorName:
+                    type: string
+                  LicensorDescription:
+                    type: string
+                  LicensorTermsOfUseURL:
+                    type: string
+                  IsThirdPartyLicensor:
+                    type: boolean
+                  LicenseAgreementID:
+                    type: integer
+                  LicenseAgreementText:
+                    type: string
+              PackageTemplateRequiresApprovalToSubscribe:
+                type: boolean
+              PackageTemplateIsSubscribed:
+                type: boolean
+              PackageTemplateName:
+                type: string
+              PackageTemplateSourceName:
+                type: string
+              PackageTemplateCategoryName:
+                type: string
+              PackageTemplateVersion:
+                type: string
+              PackageTypeID:
+                type: integer
+              PackageStatusID:
+                type: integer
+              PackageApplyDate:
+                type: string
+              PackageApplyVersion:
+                type: string
+              PackageDownloadAvailable:
+                type: boolean
+  
+

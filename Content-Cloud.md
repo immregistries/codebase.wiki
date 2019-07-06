@@ -10,7 +10,7 @@ This application, once installed, will manage the subscription and downloading o
 ## Content Cloud Web Services
 The back end services used by the Content Cloud Agent are available for direct use.  Using the RESTful webservices, developers could write into applications the same operations performed by the desktop client.  The webservices provide a mechanism to subscribe to updates, and to find the ftp location of the updated code sets.
 
-The CDC provided descriptions of the services available in the [Developer Guide](VocabDeveloperReference.pdf), as well as [example integration code in C#](CCASampleCode).  Further definition of the programming interface can be found in the [OpenAPI specification](symedical-distribution.yml)
+The CDC provided descriptions of the services available in the [Developer Guide](VocabDeveloperReference.pdf), as well as [example integration code in C#](CCASampleCode).  Further definition of the programming interface can be found in the [OpenAPI specification](files/symedical-distribution.yml)
 
 ## Download updates from the CDC website
 The CDC will continue to update the public website with code set updates as they do today.
@@ -19,4 +19,4 @@ The CDC will continue to update the public website with code set updates as they
 * [Content Cloud Agent Installer](ClinicalArchitectureContentCloudInstall.jar)
 * [Content Cloud Developer Reference](VocabDeveloperReference.pdf)
 * [Cloud Agent C# Example Code](CCASampleCode)
-* [OpenAPI specification](symedical-distribution.yml)
+* [OpenAPI specification](files/symedical-distribution.yml)
