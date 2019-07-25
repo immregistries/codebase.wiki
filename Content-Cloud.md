@@ -13,7 +13,7 @@ The back end services used by the Content Cloud Agent are available for direct u
 The CDC provides descriptions of the services available in a Developer Guide, as well as example integration code in C#.  These can be obtained after completing the trainng.  Further definition of the programming interface can be found in the [OpenAPI specification](files/symedical-distribution.yml), and NIST has shared a [java implementation](https://github.com/usnistgov/vcsms-client) of the web services.
 
 ## Download updates from the CDC website
-The CDC will continue to update the public website with code set updates as they do today.
+The CDC will continue to update the [public website](https://www.cdc.gov/vaccines/programs/iis/code-sets.html) with code set updates as they do today.
 
 # Reference Links
 * [Cloud Agent Java Example Code](https://github.com/usnistgov/vcsms-client)
