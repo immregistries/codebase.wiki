@@ -10,10 +10,30 @@
 ## [2019-12-10](https://github.com/immregistries/codebase/commit/2e83608b7e8dafb033eb9cfc9163f6f97a35b6a3)
 * New Tradename "FLUZONE High-Dose Quadrivalent"
 * New CVX Code: CVX Code 197 added for influenza, high-dose, quadrivalent
-* NDC UOS addition: 49281-0120-65
-* NDC UOU addtion: 49281-0120-88
+  * NDC UOS addition: 49281-0120-65
+  * NDC UOU addition: 49281-0120-88
+
+## [2019-11-21](https://github.com/immregistries/codebase/commit/7f89b15c6fdad53c5dc5536f317993c17a63b95e)
+* Various VIS updates
+
+## [2019-09-16](https://github.com/immregistries/codebase/commit/314b0300cd677463faa3f05e0e361a0bd6356c4b)
+* Dengue
+  * Dengue Vaccine group CVX 56 activated
+* New Tradename DENGVAXIA trade name added to MVX PMC
+  * NDC UOS: 49281-0605-01
+  * NDC UOU: 49281-0606-58
+* FluMist Quadrivalent (CVX 149):
+  * NDC UOS addition: 66019-0306-10
+  * NDC UOU addition: 66019-0306-01
 
 ## [2019-09-04](https://github.com/immregistries/codebase/commit/03ad084cc127fc28675ddf2e85c0458e46c1ca95)
+* FLUCELVAX QUADRIVALENT (CVX 186) update:
+  * NDC UOS addition: 70461-0419-10
+  * NDC UOU addition: 70461-0419-11
+  * NDC UOS addition: 70461-0319-03
+  * NDC UOU addition: 70461-0319-04
+* PENTACEL (Kit) (CVX 120):
+  * NDC UOU addition: 49281-0548-58
 
 ## [2019-08-09](https://github.com/immregistries/codebase/commit/47f33dce46bb9b8f453943b947ca2c422fbb226b)
 * New CVX Code: CVX Code 196 added for tetanus and diphtheria toxoids, adsorbed, preservative free, for adult use, Lf unspecified
