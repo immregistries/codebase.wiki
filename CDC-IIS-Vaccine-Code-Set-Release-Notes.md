@@ -1,11 +1,11 @@
 ## [2020-02-12](https://github.com/immregistries/codebase/commit/e732d6ea10373378dab942acbe4bfc13cc1b099d)
 * IMOVAX RABIES (CVX 175) update:
-  * NDC UOS addition: 49281-252-51
-  * NDC UOU addition: 49281-246-58
+  * NDC UOS addition: 49281-0252-51
+  * NDC UOU addition: 49281-0246-58
 * PENTACEL (CVX 120) update:
-  * NDC UOS addition: 49281-511-05
-  * NDC UOU addition: 49281-544-58
-  * NDC UOU addition: 49281-561-01
+  * NDC UOS addition: 49281-0511-05
+  * NDC UOU addition: 49281-0544-58
+  * NDC UOU addition: 49281-0561-01
 
 ## [2019-12-10](https://github.com/immregistries/codebase/commit/2e83608b7e8dafb033eb9cfc9163f6f97a35b6a3)
 * New Tradename "FLUZONE High-Dose Quadrivalent"
