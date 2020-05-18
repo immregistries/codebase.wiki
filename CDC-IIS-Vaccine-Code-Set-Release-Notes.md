@@ -1,7 +1,20 @@
 ## [2020-05-11](https://github.com/immregistries/codebase/commit/6ae5439b0573236f25d90eddbf05e9e5d2b800e8)
+* New CVX Code: 198, "Diphtheria, pertussis, tetanus, hepatitis B, Haemophilus Influenza Type b, (Pentavalent)"
 * New CVX Code: 200, "influenza, seasonal, Southern Hemisphere, quadrivalent, pediatric 0.25mL dose, preservative free"
 * New CVX Code: 201, "influenza, seasonal, Southern Hemisphere, quadrivalent, 0.5mL dose, no preservative"
 * New CVX Code: 202, "influenza, seasonal, Southern Hemisphere, quadrivalent, 0.5mL dose, with preservative"
+* FLUZONE QUADRIVALENT SOUTHERN HEMISPHERE (CVX 202):
+  * NDC UOS addition: 49281-0336-15
+  * NDC UOU addition: 49281-0336-78
+* FLUZONE QUADRIVALENT SOUTHERN HEMISPHERE (CVX 201):
+  * NDC UOS addition: 49281-0320-50
+  * NDC UOU addition: 49281-0320-88
+* FLUZONE QUADRIVALENT SOUTHERN HEMISPHERE (CVX 200):
+  * NDC UOS addition: 49281-0181-25
+  * NDC UOU addition: 49281-0181-00
+* VAXELIS (CVX 146):
+  * NDC UOS addition: 63361-0243-10
+  * NDC UOU addition: 63361-0243-58
 
 ## [2020-02-12](https://github.com/immregistries/codebase/commit/e732d6ea10373378dab942acbe4bfc13cc1b099d)
 * IMOVAX RABIES (CVX 175) update:
