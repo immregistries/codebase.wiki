@@ -37,9 +37,6 @@
 * Flulaval Quadrivalent (CVX 150) update:
   * NDC UOS addition: 19515-0816-52
   * NDC UOU addition: 19515-0816-41
-* FLUZONE QUADRIVALENT (CVX 150) update:
-  * NDC UOS addition: 49281-0420-50
-  * NDC UOU addition: 49281-0420-88
 * FLUZONE QUADRIVALENT (CVX 158) update:
   * NDC UOS addition: 49281-0633-15
   * NDC UOU addition: 49281-0633-78
