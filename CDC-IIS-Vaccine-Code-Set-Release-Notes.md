@@ -1,3 +1,57 @@
+## [2020-07-28](https://github.com/immregistries/codebase/commit/6858dc66e82e5e22022e627b86d2731aa6753b1d)
+* New CVX Code: 203, "meningococcal polysaccharide (groups A, C, Y, W-135) tetanus toxoid conjugate vaccine .5mL dose, preservative free"
+* New CVX Code: 205, "influenza, seasonal vaccine, quadrivalent, adjuvanted, .5mL dose, preservative free"
+* New CVX Code: 206, "smallpox monkeypox vaccine, live attenuated, preservative free (National Stockpile) Notes: National Stockpile Only. FDA US Licensed products JYNNEOS (also brandnames IMVAMUNE, IMVANEX)"
+* CPT Added: Code 90619 (CVX 203)
+* New Tradename "FLUAD Quadrivalent" (CVX 205) added to MVX SEQ
+  * NDC UOS addition: 70461-0120-03
+  * NDC UOU addition: 70461-0120-04
+* New Tradename "MenQuadfi" (CVX 203) added to MVX PMC
+  * NDC UOS addition: 49281-0590-05
+  * NDC UOU addition: 49281-0590-58
+* New Tradename "JYNNEOS" (CVX 206) added
+* Afluria Quadrivalent (CVX 158) update:
+  * NDC UOS addition: 33332-0420-10
+  * NDC UOU addition: 33332-0420-11
+* Afluria Quadrivalent (CVX 161) update:
+  * NDC UOS addition: 33332-0220-20
+  * NDC UOU addition: 33332-0220-21
+* Afluria Quadrivalent (CVX 150) update:
+  * NDC UOS addition: 33332-0320-01
+  * NDC UOU addition: 33332-0320-02
+* FLUAD (CVX 168) update:
+  * NDC UOS addition: 70461-0020-03
+  * NDC UOU addition: 70461-0020-04
+* FLUARIX QUADRIVALENT (CVX 150) update:
+  * NDC UOS addition: 58160-0885-52
+  * NDC UOU addition: 58160-0885-41
+* Flublok Quadrivalent Northern Hemisphere(CVX 185):
+  * NDC UOS addition: 49281-0720-10
+  * NDC UOU addition: 49281-0720-88
+* FLUCELVAX QUADRIVALENT (CVX 186) update:
+  * NDC UOS addition: 70461-0420-10
+  * NDC UOU addition: 70461-0420-11
+* FLUCELVAX QUADRIVALENT (CVX 171) update:
+  * NDC UOS addition: 70461-0320-03
+  * NDC UOU addition: 70461-0320-04
+* Flulaval Quadrivalent (CVX 150) update:
+  * NDC UOS addition: 19515-0816-52
+  * NDC UOU addition: 19515-0816-41
+* FLUZONE QUADRIVALENT (CVX 150) update:
+  * NDC UOS addition: 19515-0816-52
+  * NDC UOU addition: 49281-0420-88
+* FLUZONE QUADRIVALENT (CVX 158) update:
+  * NDC UOS addition: 49281-0633-15
+  * NDC UOU addition: 49281-0633-78
+* FLUZONE QUADRIVALENT (CVX 161) update:
+  * NDC UOS addition: 49281-0520-25
+  * NDC UOU addition: 49281-0520-00
+* FLUZONE QUADRIVALENT (CVX 150) update:
+  * NDC UOS addition: 49281-0420-50
+  * NDC UOU addition: 49281-0420-58
+  * NDC UOU addition: 49281-0420-88
+
+
 ## [2020-05-11](https://github.com/immregistries/codebase/commit/6ae5439b0573236f25d90eddbf05e9e5d2b800e8)
 * New CVX Code: 198, "Diphtheria, pertussis, tetanus, hepatitis B, Haemophilus Influenza Type b, (Pentavalent)"
 * New CVX Code: 200, "influenza, seasonal, Southern Hemisphere, quadrivalent, pediatric 0.25mL dose, preservative free"
