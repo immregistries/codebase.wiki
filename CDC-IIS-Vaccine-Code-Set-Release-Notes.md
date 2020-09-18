@@ -1,3 +1,8 @@
+## [2020-08-27](https://github.com/immregistries/codebase/commit/6a78772628bf1917d6c5b0ac2be3ee227506a981)
+* FluMist Quadrivalent (CVX 149) update:
+  * NDC UOS addition: 66019-0307-01
+  * NDC UOU addition: 66019-0307-10
+
 ## [2020-07-28](https://github.com/immregistries/codebase/commit/6858dc66e82e5e22022e627b86d2731aa6753b1d)
 * New CVX Code: 203, "meningococcal polysaccharide (groups A, C, Y, W-135) tetanus toxoid conjugate vaccine .5mL dose, preservative free"
 * New CVX Code: 205, "influenza, seasonal vaccine, quadrivalent, adjuvanted, .5mL dose, preservative free"
@@ -50,7 +55,6 @@
   * NDC UOS addition: 49281-0420-50
   * NDC UOU addition: 49281-0420-58
   * NDC UOU addition: 49281-0420-88
-
 
 ## [2020-05-11](https://github.com/immregistries/codebase/commit/6ae5439b0573236f25d90eddbf05e9e5d2b800e8)
 * New CVX Code: 198, "Diphtheria, pertussis, tetanus, hepatitis B, Haemophilus Influenza Type b, (Pentavalent)"
